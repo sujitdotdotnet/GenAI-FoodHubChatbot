@@ -6,9 +6,9 @@ langchain-experimental==0.3.4
 pandas==2.2.2
 numpy==2.0.2
 streamlit==1.36.0
-langchain-core==0.3.81
+langchain-core==0.3.84
 langchain-text-splitters==0.3.11
-langsmith==0.6.3
+langsmith==0.4.59
 SQLAlchemy==2.0.45
 requests==2.32.4
 PyYAML==6.0.3
