@@ -5,8 +5,8 @@ langchainhub==0.1.21
 langchain-experimental==0.3.4
 pandas==2.2.2
 numpy==2.0.2
-streamlit==1.36.0
-langchain-core==1.2.11
+streamlit==1.53.1
+langchain-core==0.3.81
 langchain-text-splitters==0.3.11
 langsmith==0.4.59
 SQLAlchemy==2.0.45
